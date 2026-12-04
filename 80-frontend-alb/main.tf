@@ -35,7 +35,7 @@ resource "aws_lb_listener" "https" {
 
 resource "aws_route53_record" "frontend_alb" {
   zone_id = var.zone_id
-  name    = "${var.project}-${var.environment}.${var.domain_name}" # roboshop-dev.daws92s.store
+  name    = "${var.project}-${var.environment}.${var.domain_name}" # roboshop-dev.lmsconsultant.shop
   type    = "A"
 
   alias {

@@ -7,11 +7,11 @@ variable "environment" {
 }
 
 variable "zone_id" {
-    default = "Z01595761DU8O4AX48D6A"
+    default = "Z02446633PE609T8XV8U4"
 }
 
 variable "domain_name" {
-    default = "daws92s.store"
+    default = "lmsconsultant.shop"
 }
 
 variable "app_version" {

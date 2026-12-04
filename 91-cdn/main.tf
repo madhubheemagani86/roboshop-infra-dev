@@ -71,7 +71,7 @@ resource "aws_cloudfront_distribution" "alb" {
 
 resource "aws_route53_record" "cdn" {
   zone_id = var.zone_id
-  name    = "${var.project}-cdn.${var.domain_name}" # roboshop-cdn.daws92s.store
+  name    = "${var.project}-cdn.${var.domain_name}" # roboshop-cdn.lmsconsultant.shop
   type    = "A"
 
   alias {
